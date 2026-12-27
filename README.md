@@ -2,7 +2,7 @@
 
   <!-- Animated Typing SVG Banner -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&multiline=true&width=620&height=100&lines=Hi%2C+I'm+Yagyansh+Sharma+%F0%9F%91%8B;Dev+Ops+%7C+Backend+Engineering+%7C+; Cloud+%26+Computing+" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&multiline=true&width=620&height=100&lines=Hi%2C+I'm+Yagyansh+Sharma+%F0%9F%91%8B;Dev+Ops+%7C+Backend+Engineering+; Cloud+%26+Computing" alt="Typing SVG" />
   </a>
 
   <!-- Animated Tech Art -->
@@ -29,10 +29,15 @@
 **- 👨‍💻** *An aspiring Backend & DevOps Engineer passionate about building scalable systems and exploring the infrastructure behind modern applications.*
 
 **- ⚙️** *Fascinated by Backend Architecture, Cloud Computing, Distributed Systems, and Automation.*
+
 **- 🐍** *Building with Python, FastAPI, PostgreSQL, and Docker while exploring the world of CI/CD and Cloud Infrastructure.*
+
 **- ☁️** *Exploring DevOps practices, Linux environments, containerization, and cloud-native technologies.*
+
 **- 🧠** *I love learning things by doing, and I have a strong interest in how modern software and AI systems actually run in the real world.*
+
 **- 🔭** *Currently focused on becoming a better engineer through hands-on projects, continuous learning, and experimentation.*
+
 * ⚡ **Engineering Philosophy:** *"Build it to break quietly, log loudly, and recover before anyone notices."*
 
 ---
