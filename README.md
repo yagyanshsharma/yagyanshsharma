@@ -25,10 +25,6 @@
 ---
 
 ### 🚀 About Me
-
-* 🔭 **Currently Building:** Turning ML models into actual working APIs and reliable data pipelines* 
-* 🧠 **Upskilling in:** MLOps & DevOps (Docker, CI/CD, experiment tracking)  
-* 💬 **Ask Me About:** Data engineering, Ml fundamentals and neural networks.
   
 * ⚡ **Engineering Philosophy:** *"Build it to break quietly, log loudly, and recover before anyone notices."*
 
